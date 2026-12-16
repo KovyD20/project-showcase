@@ -7,3 +7,8 @@
 *.pem
 *.key
 service-account*.json
+
+# Claude Code: share settings.json, keep local state out
+.claude/*
+!.claude/settings.json
+CLAUDE.local.md
